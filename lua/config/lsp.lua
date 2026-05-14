@@ -1,0 +1,11 @@
+vim.lsp.enable({
+  "bashls",
+  "biome",
+  "cssls",
+  "html",
+  "lua_ls",
+  "oxlint",
+  "tailwindcss",
+  "vtsls",
+  "yamlls",
+})
