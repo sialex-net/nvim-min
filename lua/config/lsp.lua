@@ -3,6 +3,7 @@ vim.lsp.enable({
   "biome",
   "cssls",
   "html",
+  "jsonls",
   "lua_ls",
   "oxlint",
   "tailwindcss",
