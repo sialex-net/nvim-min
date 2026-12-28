@@ -7,25 +7,17 @@ wk.setup({
   preset = "helix",
 })
 wk.add({
-  { "<leader>q", group = "quit/session" },
-  { "<leader>x", group = "diagnostics/quickfix", icon = { icon = "󱖫 ", color = "green" } },
-  { "g", group = "go to" },
-  { "z", group = "fold" },
   {
     "<leader>b",
-    group = "buffer",
+    group = "Buffer",
     expand = function()
       return require("which-key.extras").expand.buf()
     end,
   },
-  {
-    "<leader>w",
-    group = "windows",
-    proxy = "<C-w>",
-    expand = function()
-      return require("which-key.extras").expand.win()
-    end,
-  },
+  { "<leader>c", group = "Code" },
+  { "<leader>d", group = "Debug" },
+  { "<leader>dp", group = "Profiler" },
+  { "<leader>f", group = "Find/File" },
   {
     "<leader>fC",
     group = "Copy Path",
@@ -71,4 +63,21 @@ wk.add({
       desc = "Window Hydra Mode (which-key)",
     },
   },
+  { "<leader>g", group = "Git" },
+  { "<leader>gh", group = "Hunks" },
+  { "<leader>p", group = "Put" },
+  { "<leader>q", group = "Quit/Session" },
+  { "<leader>s", group = "Search" },
+  { "<leader>u", group = "UI/Toggle" },
+  {
+    "<leader>w",
+    group = "Windows",
+    proxy = "<C-w>",
+    expand = function()
+      return require("which-key.extras").expand.win()
+    end,
+  },
+  { "<leader>x", group = "Diagnostics/Quickfix", icon = { icon = "󱖫 ", color = "green" } },
+  { "g", group = "Go To" },
+  { "z", group = "Fold" },
 })

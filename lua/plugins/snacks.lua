@@ -154,7 +154,7 @@ local   keymaps = {
     { "<Leader>fg", function() Snacks.picker.git_files() end, desc = "Find Git Files" },
     { "<Leader>fp", function() Snacks.picker.projects() end, desc = "Projects" },
     { "<Leader>fr", function() Snacks.picker.recent() end, desc = "Recent" },
-    { "<leader>fR", function() Snacks.picker.recent({ filter = { cwd = true } }) end, { desc = "Recent Local" }},
+    { "<Leader>fR", function() Snacks.picker.recent({ filter = { cwd = true } }) end, desc = "Recent Local" },
     -- git
     { "<Leader>gb", function() Snacks.picker.git_branches() end, desc = "Git Branches" },
     { "<Leader>gl", function() Snacks.picker.git_log() end, desc = "Git Log" },

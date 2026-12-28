@@ -46,5 +46,5 @@ require("cokeline").setup({
   },
 })
 
-vim.keymap.set("n", "<Leader><Tab>", "<Plug>(cokeline-switch-next)", { silent = true })
-vim.keymap.set("n", "<Leader><S-Tab>", "<Plug>(cokeline-switch-prev)", { silent = true })
+vim.keymap.set("n", "<Leader><Tab>", "<Plug>(cokeline-switch-next)", { silent = true, desc = "Switch Buffer Right" })
+vim.keymap.set("n", "<Leader><S-Tab>", "<Plug>(cokeline-switch-prev)", { silent = true, desc = "Switch Buffer Left" })
