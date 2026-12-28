@@ -5,6 +5,7 @@ vim.pack.add({
 local wk = require("which-key")
 wk.setup({
   preset = "helix",
+  sort = { "group", "alphanum" },
 })
 wk.add({
   {
