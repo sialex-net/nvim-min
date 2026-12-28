@@ -22,10 +22,8 @@ return {
   filetypes = {
     -- html
     "astro",
-    "astro-markdown",
     "html",
     "markdown",
-    "mdx",
     -- css
     "css",
     -- js
