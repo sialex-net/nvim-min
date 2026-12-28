@@ -49,20 +49,6 @@ wk.add({
       end,
       desc = "Copy relative file path",
     },
-    {
-      "<leader>?",
-      function()
-        require("which-key").show({ global = false })
-      end,
-      desc = "Buffer Keymaps (which-key)",
-    },
-    {
-      "<C-w><space>",
-      function()
-        require("which-key").show({ keys = "<c-w>", loop = true })
-      end,
-      desc = "Window Hydra Mode (which-key)",
-    },
   },
   { "<leader>g", group = "Git" },
   { "<leader>gh", group = "Hunks" },
@@ -79,6 +65,20 @@ wk.add({
     end,
   },
   { "<leader>x", group = "Diagnostics/Quickfix", icon = { icon = "󱖫 ", color = "green" } },
+  {
+    "<leader>?",
+    function()
+      require("which-key").show({ global = false })
+    end,
+    desc = "Buffer Keymaps (which-key)",
+  },
+  {
+    "<C-w><space>",
+    function()
+      require("which-key").show({ keys = "<c-w>", loop = true })
+    end,
+    desc = "Window Hydra Mode (which-key)",
+  },
   { "g", group = "Go To" },
   { "z", group = "Fold" },
 })
