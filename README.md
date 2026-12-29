@@ -35,7 +35,7 @@ nvim-pack-lock.json       vim.pack lockfile (pinned plugin commits)
 
 ## What's in it
 
-**Plugins** (via `vim.pack.add`, pinned by `nvim-pack-lock.json`): blink.cmp, codediff, conform, diffview, flash, gitsigns, grug-far, markdown-preview, mini.pairs, mini.surround, neogit, noice, nvim-cokeline, nvim-treesitter (+ textobjects), nvim-web-devicons, plenary, render-markdown, snacks, tokyonight, which-key, yanky.
+**Plugins** (via `vim.pack.add`, pinned by `nvim-pack-lock.json`): blink.cmp, codediff, conform, diffview, flash, gitsigns, grug-far, mini.pairs, mini.surround, neogit, noice, nvim-cokeline, nvim-treesitter (+ textobjects), nvim-web-devicons, plenary, render-markdown, snacks, tokyonight, which-key, yanky.
 
 **LSP servers enabled** (via `vim.lsp.enable` in `lua/config/lsp.lua`): bashls, biome, cssls, html, jsonls, lua_ls, oxlint, tailwindcss, vtsls, yamlls.
 

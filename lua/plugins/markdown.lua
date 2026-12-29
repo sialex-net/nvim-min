@@ -1,6 +1,5 @@
 vim.pack.add({
   "https://github.com/MeanderingProgrammer/render-markdown.nvim",
-  "https://github.com/iamcco/markdown-preview.nvim",
 })
 
 local renderOpts = {
@@ -214,9 +213,3 @@ vim.keymap.set("n", "<leader>um", function()
     rm.enable()
   end
 end, { desc = "Toggle Render Markdown" })
-
--- Markdown preview
-vim.keymap.set("n", "<leader>cp", function()
-  vim.fn["mkdp#util#install"]()
-  vim.cmd("MarkdownPreviewToggle")
-end, { desc = "Markdown preview" })
