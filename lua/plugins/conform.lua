@@ -9,7 +9,12 @@ require("conform").setup({
     json = { "oxfmt", "biome-check" },
     jsonc = { "oxfmt", "biome-check" },
     lua = { "stylua" },
-    markdown = { "oxfmt" },
+    -- Return nothing when oxfmt is missing, to avoid conform's "Formatters
+    -- unavailable" notice on save. Other filetypes still show it.
+    markdown = function(bufnr)
+      local oxfmt = require("conform").get_formatter_info("oxfmt", bufnr)
+      return oxfmt.available and { "oxfmt" } or {}
+    end,
     toml = { "taplo" },
     typescript = { "oxfmt", "biome-check" },
     typescriptreact = { "oxfmt", "biome-check" },
